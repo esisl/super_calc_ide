@@ -1,0 +1,21 @@
+10 LOAD_MAP(0)
+15 CLS(0)
+20 LET x = 0
+30 LET y = 0
+40 LET c = GET_CELL(x,y)
+50 IF c=46 THEN GOTO 100
+60 LET xx=x*8
+70 LET yy=y*8
+80 CUR(xx,yy)
+90 SHOW(0,xx,yy,1,1,5,0)
+100 LET x = x + 1
+110 IF x<20 THEN GOTO 40
+120 LET x = 0
+130 LET y = y + 1
+140 IF y>10 THEN GOTO 160
+150 GOTO 40
+160 PRINT "The End"
+
+
+
+
